@@ -1,0 +1,6 @@
+{
+  "name": "Helios Studio",
+  "description": "Upload a photo to create five cohesive professional variations with natural sun lighting studies and persistent session history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
